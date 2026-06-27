@@ -3,12 +3,12 @@
     "traveler": [
         {"name": "Quimeka Saunders",
         "email": "Quimeka.saunders@gmail.com",
-        "phone":  7169992345
+        "phone":  "7169992345"
     }],
     "destinations": [
-        {"location": "New York",
+        {"location": "New York, NY",
         "arrivalDate": "2026-11-15",
-        "deparrtureDate": "2026-11-25",
+        "departureDate": "2026-11-25",
         "activities": [
             {   "title": "skydiving",
                 "time": "10:00 AM"
@@ -18,7 +18,7 @@
                 "time": "1:00 PM"
             }
         ]},
-         {"location": "Atlanta",
+         {"location": "Atlanta, GA",
         "arrivalDate": "2026-12-15",
         "deparrtureDate": "2026-12-25",
         "activities": [
