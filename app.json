@@ -20,7 +20,7 @@
         ]},
          {"location": "Atlanta, GA",
         "arrivalDate": "2026-12-15",
-        "deparrtureDate": "2026-12-25",
+        "departureDate": "2026-12-25",
         "activities": [
             {   "title": "Go Kart Racing",
                 "time": "07:00 PM"
